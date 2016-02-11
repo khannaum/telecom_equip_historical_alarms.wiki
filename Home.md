@@ -3,12 +3,12 @@ Welcome to the telecom_equip_historical_alarms wiki!
 
 ________________________________________
 Problem Statement
-Automate and combine  six  hourly (Historical & Active) specific alarms from all bss(base stations systems) vendors from OMC’s(Operations Management Crontrollers) 
+Automate and Combine   (Historical & Active) specific alarms from all Network Access & Core Networks vendors from OMC’s(Operations Management Crontrollers) 
 ________________________________________
 Data Set
 Huawei:- 
 ZTE:
-Escisson
+Ericsson
 ________________________________________
 Solution
 Huawei:-
